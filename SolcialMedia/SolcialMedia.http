@@ -1,0 +1,6 @@
+@SolcialMedia_HostAddress = http://localhost:5193
+
+GET {{SolcialMedia_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
