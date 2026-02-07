@@ -1,33 +1,33 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "E:\\asp\\SolcialMedia\\",
+  "WorkspaceRootPath": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|e:\\asp\\solcialmedia\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|c:\\shostak vasilily\\repos\\solialmedia\\solcialmedia\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|e:\\asp\\solcialmedia\\entities\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|c:\\shostak vasilily\\repos\\solialmedia\\solcialmedia\\entities\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|solutionrelative:entities\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|e:\\asp\\solcialmedia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|c:\\shostak vasilily\\repos\\solialmedia\\solcialmedia\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|e:\\asp\\solcialmedia\\db\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|c:\\shostak vasilily\\repos\\solialmedia\\solcialmedia\\db\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|solutionrelative:db\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|e:\\asp\\solcialmedia\\db\\entities\\follow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|c:\\shostak vasilily\\repos\\solialmedia\\solcialmedia\\db\\entities\\follow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|solutionrelative:db\\entities\\follow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|e:\\asp\\solcialmedia\\db\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|c:\\shostak vasilily\\repos\\solialmedia\\solcialmedia\\db\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|solutionrelative:db\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|e:\\asp\\solcialmedia\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|c:\\shostak vasilily\\repos\\solialmedia\\solcialmedia\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{2B3A39DE-479C-4565-9CE8-A9ED87E360D6}|SolcialMedia.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
@@ -38,50 +38,29 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "UserDto.cs",
-              "DocumentMoniker": "E:\\asp\\SolcialMedia\\Entities\\UserDto.cs",
+              "DocumentMoniker": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Entities\\UserDto.cs",
               "RelativeDocumentMoniker": "Entities\\UserDto.cs",
-              "ToolTip": "E:\\asp\\SolcialMedia\\Entities\\UserDto.cs",
+              "ToolTip": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Entities\\UserDto.cs",
               "RelativeToolTip": "Entities\\UserDto.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-17T07:43:18.279Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+              "WhenOpened": "2026-01-17T07:43:18.279Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "E:\\asp\\SolcialMedia\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
-              "ToolTip": "E:\\asp\\SolcialMedia\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Controllers\\HomeController.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAcwDYAAAAjAAAAAAAAAA==",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwDYAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-17T07:29:56.569Z",
               "EditorCaption": ""
@@ -90,66 +69,61 @@
               "$type": "Document",
               "DocumentIndex": 6,
               "Title": "appsettings.Development.json",
-              "DocumentMoniker": "E:\\asp\\SolcialMedia\\appsettings.Development.json",
+              "DocumentMoniker": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\appsettings.Development.json",
               "RelativeDocumentMoniker": "appsettings.Development.json",
-              "ToolTip": "E:\\asp\\SolcialMedia\\appsettings.Development.json",
+              "ToolTip": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\appsettings.Development.json",
               "RelativeToolTip": "appsettings.Development.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABDAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-01-17T06:51:07.444Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-17T06:51:07.444Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "E:\\asp\\SolcialMedia\\Program.cs",
+              "DocumentMoniker": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "E:\\asp\\SolcialMedia\\Program.cs",
+              "ToolTip": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Program.cs",
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-17T06:47:31.29Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-17T06:47:31.29Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "E:\\asp\\SolcialMedia\\Db\\ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Db\\ApplicationDbContext.cs",
               "RelativeDocumentMoniker": "Db\\ApplicationDbContext.cs",
-              "ToolTip": "E:\\asp\\SolcialMedia\\Db\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Db\\ApplicationDbContext.cs",
               "RelativeToolTip": "Db\\ApplicationDbContext.cs",
               "ViewState": "AgIAAA4AAAAAAAAAAAAIwBYAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-17T06:26:20.308Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-17T06:26:20.308Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
               "Title": "Follow.cs",
-              "DocumentMoniker": "E:\\asp\\SolcialMedia\\Db\\Entities\\Follow.cs",
+              "DocumentMoniker": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Db\\Entities\\Follow.cs",
               "RelativeDocumentMoniker": "Db\\Entities\\Follow.cs",
-              "ToolTip": "E:\\asp\\SolcialMedia\\Db\\Entities\\Follow.cs",
+              "ToolTip": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Db\\Entities\\Follow.cs",
               "RelativeToolTip": "Db\\Entities\\Follow.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAfAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-17T06:19:01.631Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-17T06:19:01.631Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
               "Title": "User.cs",
-              "DocumentMoniker": "E:\\asp\\SolcialMedia\\Db\\Entities\\User.cs",
+              "DocumentMoniker": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Db\\Entities\\User.cs",
               "RelativeDocumentMoniker": "Db\\Entities\\User.cs",
-              "ToolTip": "E:\\asp\\SolcialMedia\\Db\\Entities\\User.cs",
+              "ToolTip": "C:\\Shostak Vasilily\\repos\\solialMedia\\SolcialMedia\\Db\\Entities\\User.cs",
               "RelativeToolTip": "Db\\Entities\\User.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-17T06:16:19.345Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-17T06:16:19.345Z"
             }
           ]
         }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SolcialMedia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ec4b346cd735701f9aa54e374e45ed0f87a8fce")]
 [assembly: System.Reflection.AssemblyProductAttribute("SolcialMedia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SolcialMedia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
